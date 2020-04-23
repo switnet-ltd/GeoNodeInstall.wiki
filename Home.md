@@ -791,3 +791,8 @@ Continuamos actualizando el redireccionamiento SSL desde la interfaz grafica,
 En el menú lateral búsque la sección **Seguridad** > **Usuarios, Grupos, Roles** bajo la pestaña Users/Groups.
 
 Editar usuario admin, modifique su contraseña y guarde los cambios.
+\
+\
+\
+\
+© Copyright 2017-2019, Open Source Geospatial Foundation, CC-SA
